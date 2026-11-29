@@ -1229,8 +1229,7 @@ h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
 .project-card__link:hover { gap: 0.75rem; color: #e1ff88; }
 .project-card__visual:hover .project-card__visit { transform: translateY(-1px); background: #dcff80; }
 
-/* Small status tag pinned to the top of a project card's browser mockup —
-   used on cards whose build is still in progress. */
+/* Small status tag pinned to the top of a project card's browser mockup. */
 .project-card__badge {
   position: absolute;
   top: clamp(1.05rem, 2vw, 1.5rem);
@@ -1258,6 +1257,15 @@ h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
   background: #0a0f02;
   flex: none;
   animation: pulse 2.4s ease-in-out infinite;
+}
+.project-card__badge--completed {
+  background: #d8e7df;
+  color: #14382b;
+  letter-spacing: 0.1em;
+}
+.project-card__badge--completed i {
+  background: #267653;
+  animation: none;
 }
 /* Preview stills whose source dimensions we don't control keep the mockup's
    shape via a fixed frame + cover crop (top of the page stays visible). */
