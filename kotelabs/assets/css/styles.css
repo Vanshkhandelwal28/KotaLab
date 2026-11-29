@@ -1274,6 +1274,11 @@ h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
   object-fit: cover;
   object-position: top center;
 }
+.project-browser__viewport img.preview-contain {
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+}
 
 /* ==========================================================================
    PROCESS (sticky rail)
